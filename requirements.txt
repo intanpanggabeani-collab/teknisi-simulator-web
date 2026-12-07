@@ -1,2 +1,1 @@
-streamlit>=1.42
-pygame>=2.5
+streamlit>=1.42,<2.0
